@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="PRESENTS - The definitive authority in hairdressing, styled after premium editorial standards.">
+    <title>PRESENTS | Editorial Unisex Salon & Makeup Studio</title>
+    <!-- Premium Geometric Sans Serif Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+</head>
+
+<body class="editorial-theme">
+
+    <!-- Navigation -->
+    <nav class="navbar border-nav" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-brand">
+                <img src="assets/images/magenta_logo.png" alt="PRESENTS Logo Icon" class="brand-icon">
+                <div class="brand-text">
+                    <span class="brand-name">PRESENTS</span>
+                    <span class="brand-slogan">U INSPIRE ME</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#services">SERVICES</a></li>
+                <li><a href="#about">THE SALON</a></li>
+                <li><a href="#gallery">LOOKBOOK</a></li>
+                <li><a href="#booking" class="nav-btn btn-square">BOOK</a></li>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-nav-overlay">
+        <ul class="mobile-nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#services">SERVICES</a></li>
+            <li><a href="#about">THE SALON</a></li>
+            <li><a href="#gallery">LOOKBOOK</a></li>
+            <li><a href="#booking">BOOK APPOINTMENT</a></li>
+        </ul>
+    </div>
+
+    <!-- Stark Hero Section -->
+    <header id="home" class="hero-stark">
+        <div class="hero-bg-stark">
+            <img src="assets/images/hero_salon_real_png_1774682622589.png" alt="PRESENTS Salon Campaign">
+        </div>
+
+        <div class="hero-content-stark">
+            <h1 class="gsap-hero-title">REDEFINE<br>THE ART<br>OF HAIR.</h1>
+            <p class="gsap-hero-text">The definitive standard in global hairdressing and editorial makeup layout.</p>
+        </div>
+    </header>
+
+    <!-- Edge Services Section -->
+    <section id="services" class="services-stark section-padding">
+        <div class="container">
+            <div class="section-heading-stark">
+                <h2>OUR SERVICES</h2>
+                <div class="heading-line-stark center"></div>
+            </div>
+
+            <div class="carousel-container">
+                <button class="carousel-nav prev" id="carouselPrev">&#10094;</button>
+                <div class="services-carousel-track" id="servicesTrack">
+                    <!-- Card 1: SPMU -->
+                    <div class="flip-card gsap-service hoverable-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="assets/images/service_spmu_png_1774685895190.png" alt="SPMU Service">
+                                <h3>SPMU</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>SPMU</h3>
+                                <p>Semi-permanent makeup artistry including flawless microblading and lip blush for
+                                    long-lasting perfection.</p>
+                                <span class="price">Starting from ₹3000</span>
+                                <a href="#booking" class="btn btn-stark">BOOK NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2: HAIR -->
+                    <div class="flip-card gsap-service hoverable-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="assets/images/service_hair_png_1774685913722.png" alt="Hair Styling">
+                                <h3>HAIR</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>HAIR</h3>
+                                <p>Avant-garde cuts, hyper-dimensional coloring, and runway-ready styling crafted for
+                                    you.</p>
+                                <span class="price">Starting from ₹1500</span>
+                                <a href="#booking" class="btn btn-stark">BOOK NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3: SPA -->
+                    <div class="flip-card gsap-service hoverable-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="assets/images/service_spa_png_1774685929401.png" alt="Spa Facial">
+                                <h3>SPA</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>SPA</h3>
+                                <p>Deeply relaxing facials, skin-care treatments, and massages to rejuvenate your
+                                    natural glow.</p>
+                                <span class="price">Starting from ₹2000</span>
+                                <a href="#booking" class="btn btn-stark">BOOK NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 4: GROOMING -->
+                    <div class="flip-card gsap-service hoverable-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="assets/images/mens_fashion_hair_1774679900928.png" alt="Men's Grooming">
+                                <h3>GROOMING</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>GROOMING</h3>
+                                <p>Precision beard fading, hot towel shaves, and comprehensive luxury male grooming
+                                    services.</p>
+                                <span class="price">Starting from ₹800</span>
+                                <a href="#booking" class="btn btn-stark">BOOK NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 5: MAKEUP -->
+                    <div class="flip-card gsap-service hoverable-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="assets/images/fashion_makeup_1774679930797.png" alt="Airbrush Makeup">
+                                <h3>MAKEUP</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>MAKEUP</h3>
+                                <p>High-definition luxury airbrush makeup for runway-ready glamour or special occasions.
+                                </p>
+                                <span class="price">Starting from ₹2500</span>
+                                <a href="#booking" class="btn btn-stark">BOOK NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 6: BRIDAL -->
+                    <div class="flip-card gsap-service hoverable-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="assets/images/bridal_makeup_1774678011613.png" alt="Premium Bridal Packages">
+                                <h3>BRIDAL</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>BRIDAL</h3>
+                                <p>Exquisite bridal styling combining traditional elegance with modern techniques for
+                                    your big day.</p>
+                                <span class="price">Starting from ₹15000</span>
+                                <a href="#booking" class="btn btn-stark">BOOK NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 7: COLORING -->
+                    <div class="flip-card gsap-service hoverable-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="assets/images/womens_styling_1774677989404.png" alt="Advanced Hair Coloring">
+                                <h3>COLORING</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>COLORING</h3>
+                                <p>Masterclass balayage, dimensional highlights, and rich permanent root touch-ups.</p>
+                                <span class="price">Starting from ₹4000</span>
+                                <a href="#booking" class="btn btn-stark">BOOK NOW</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-nav next" id="carouselNext">&#10095;</button>
+            </div>
+            <p class="services-hint">
+                <span class="hint-icon">👆</span> Tap a service card to reveal the price
+            </p>
+        </div>
+    </section>
+
+    <!-- The Salon (About) -->
+    <section id="about" class="about-stark">
+        <div class="stark-split">
+            <div class="stark-split-img gsap-about-img">
+                <img src="assets/images/hero_salon_presents_png_1774682202126.png" alt="Salon Interior Minimalist">
+            </div>
+            <div class="stark-split-text gsap-about-text">
+                <h2>THE BRAND</h2>
+                <div class="heading-line-stark left"></div>
+                <p>PRESENTS is more than a salon; it is a global authority in fashion-led hairdressing and cosmetics.
+                </p>
+                <p>Drawing heavily from international fashion week runways, our creative directors deliver unparalleled
+                    precision, geometry, and structural styling to our demanding clientele.</p>
+                <a href="#gallery" class="btn btn-stark-outline mt-5">VIEW THE LOOKBOOK</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lookbook / Gallery -->
+    <section id="gallery" class="gallery-stark section-padding bg-black text-white">
+        <div class="container">
+            <div class="section-heading-stark light-mode">
+                <h2>THE LOOKBOOK</h2>
+                <div class="heading-line-stark center bg-white"></div>
+            </div>
+            <div class="masonry-grid-stark">
+                <!-- Extreme minimal masonry grid -->
+                <div class="masonry-item gsap-gallery"><img src="assets/images/hero_salon_real_png_1774682622589.png"
+                        alt="Look 1"></div>
+                <div class="masonry-item gsap-gallery"><img src="assets/images/mens_haircut_1774677974533.png"
+                        alt="Look 2"></div>
+                <div class="masonry-item gsap-gallery"><img src="assets/images/womens_styling_1774677989404.png"
+                        alt="Look 3"></div>
+                <div class="masonry-item gsap-gallery"><img src="assets/images/bridal_makeup_1774678011613.png"
+                        alt="Look 4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stark Booking Section -->
+    <section id="booking" class="booking-stark section-padding">
+        <div class="container z-index-10 relative">
+            <div class="booking-grid-stark">
+                <div class="booking-manifesto">
+                    <h2 class="massive-text">BOOK<br>YOUR<br>SESSION.</h2>
+                    <p class="mt-4">Connect with our creative directors via direct WhatsApp to secure your slot.</p>
+                    <div class="stark-contact-info mt-5">
+                        <p><strong>LOCATION:</strong> 33b, Murugappan St, Stuartpet, Arakkonam, Tamil Nadu 631001</p>
+                        <p><strong>TEL:</strong> +1 (555) 000-0000</p>
+                        <p><strong>EMAIL:</strong> STUDIO@PRESENTS.COM</p>
+                    </div>
+                </div>
+
+                <div class="stark-form-container">
+                    <form id="bookingForm" class="stark-form">
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="name">FULL NAME</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group half">
+                                <label for="phone">WHATSAPP NUMBER</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="service">REQUIRED SERVICE</label>
+                            <select id="service" name="service" required>
+                                <option value="" disabled selected>-- SELECT --</option>
+                                <option value="Mens Collection">MENS COLLECTION</option>
+                                <option value="Womens Styling">WOMENS STYLING & COLOUR</option>
+                                <option value="Editorial Makeup">EDITORIAL MAKEUP</option>
+                                <option value="Consultation">CONSULTATION</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="date">DATE</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group half">
+                                <label for="time">TIME</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes">OPTIONAL NOTES</label>
+                            <textarea id="notes" name="notes" rows="2"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-stark-block w-100">CONFIRM VIA WHATSAPP</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Google Reviews Section -->
+    <section id="reviews" class="location-reviews-stark section-padding" style="background: var(--bg-grey);">
+        <div class="container">
+            <div class="stark-split alignment-center" style="align-items: center; gap: 60px;">
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7772.386544653471!2d79.65630937770997!3d13.086934300000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52bc6e03ea232f%3A0x4528ef1802cd338b!2spresents%20family%20hair%20salon!5e0!3m2!1sen!2sin!4v1774680634274!5m2!1sen!2sin"
+                        width="100%" height="450"
+                        style="border:1px solid #000; filter: grayscale(100%); transition: all 0.3s ease;"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        onmouseover="this.style.filter='grayscale(0%)'"
+                        onmouseout="this.style.filter='grayscale(100%)'"></iframe>
+                </div>
+                <div class="reviews-content">
+                    <h2>GOOGLE REVIEWS</h2>
+                    <div class="heading-line-stark left"></div>
+
+                    <div class="google-badge" style="margin-bottom: 30px;">
+                        <span style="color: #FFD700; font-size: 1.5rem; letter-spacing: 5px;">★★★★★</span>
+                        <p
+                            style="font-family: var(--font-heading); font-size: 1.1rem; margin-top: 5px; color: var(--text-black);">
+                            Highly Rated in Arakkonam</p>
+                    </div>
+
+                    <div class="review-card"
+                        style="border-left: 3px solid var(--bg-black); padding-left: 20px; margin-bottom: 25px;">
+                        <p style="font-style: italic; color: var(--text-grey);">"Excellent hair styling and coloring
+                            services. The professionals here know exactly what suits you best."</p>
+                        <span
+                            style="font-family: var(--font-heading); font-weight: bold; font-size: 0.9rem; display: block; margin-top: 10px;">—
+                            GOOGLE REVIEWER</span>
+                    </div>
+
+                    <div class="review-card"
+                        style="border-left: 3px solid var(--bg-black); padding-left: 20px; margin-bottom: 40px;">
+                        <p style="font-style: italic; color: var(--text-grey);">"Best bridal makeup studio in Stuartpet,
+                            Arakkonam. Very premium and hygienic environment."</p>
+                        <span
+                            style="font-family: var(--font-heading); font-weight: bold; font-size: 0.9rem; display: block; margin-top: 10px;">—
+                            GOOGLE REVIEWER</span>
+                    </div>
+
+                    <a href="https://maps.app.goo.gl/PB71hn5SXEYgPK2A7" target="_blank" class="btn btn-stark w-100">READ
+                        ALL GOOGLE REVIEWS</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stark Footer -->
+    <footer class="footer-stark bg-black text-white">
+        <div class="container footer-content-stark">
+            <div class="footer-brand">
+                <h2 class="footer-logo">PRESENTS</h2>
+            </div>
+            <div class="footer-links">
+                <ul>
+                    <li><a href="#services">SERVICES</a></li>
+                    <li><a href="#about">THE SALON</a></li>
+                    <li><a href="#gallery">LOOKBOOK</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <a href="#">INSTAGRAM</a>
+                <a href="#">FACEBOOK</a>
+                <a href="#">YOUTUBE</a>
+            </div>
+        </div>
+        <div class="container footer-bottom-stark">
+            <p>&copy; 2026 PRESENTS GLOBAL. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <!-- Floating AI Booking / WhatsApp -->
+    <div class="float-wa-wrapper" id="floatWaWrapper">
+        <div class="float-wa-pill" id="floatWaPill">
+            <span>Book your appointment</span>
+            <button class="float-wa-pill-close" id="floatWaPillClose" aria-label="Dismiss">&#x2715;</button>
+        </div>
+        <a href="https://wa.me/919751112530?text=Hi%2C%20I'd%20like%20to%20book%20an%20appointment%20with%20PRESENTS!"
+            class="float-wa" title="AI Booking Assistant">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="30" height="30" fill="white">
+                <path
+                    d="M12.01 2.01C6.5 2.01 2.01 6.5 2.01 12c0 1.77.47 3.44 1.28 4.9L2 22l5.24-1.26c1.43.76 3.05 1.2 4.77 1.2 5.51 0 10-4.49 10-10s-4.49-10-10-10zm5.55 14.39c-.24.67-1.39 1.29-1.92 1.35-.5.06-1.14.09-3.23-.78-2.51-1.04-4.14-3.66-4.26-3.83-.12-.17-1.02-1.36-1.02-2.6 0-1.24.64-1.85.87-2.09.21-.22.48-.28.64-.28.16 0 .32 0 .45.02.14.02.32-.05.49.36.17.43.6 1.48.65 1.58.05.09.09.21.02.34-.07.13-.11.21-.22.34-.11.13-.24.28-.33.39-.1.11-.21.24-.09.45.12.21.53.9 1.15 1.45.8.71 1.48.93 1.69 1.04.21.11.33.09.46-.06.13-.15.55-.64.7-.86.15-.22.3-.18.5-.11.2.07 1.28.61 1.5.72.22.11.36.17.41.26.05.09.05.54-.19 1.21z" />
+            </svg>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+
+</html>
