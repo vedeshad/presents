@@ -731,17 +731,51 @@ img {
 }
 
 /* Location & Reviews Section */
+.map-frame {
+    position: relative;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.14), 0 2px 8px rgba(0, 0, 0, 0.08);
+    border: 2px solid #000;
+}
+
+.map-badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    left: auto;
+    z-index: 10;
+    background: #fff;
+    color: #111;
+    font-family: var(--font-heading);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 7px 14px;
+    border-radius: 30px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.map-frame iframe {
+    display: block;
+    width: 100%;
+    border: none;
+    filter: grayscale(100%) contrast(1.05);
+    transition: filter 0.4s ease;
+}
+
+.map-frame:hover iframe {
+    filter: grayscale(0%) contrast(1);
+}
+
 .location-map iframe {
     border-radius: var(--border-radius);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-    /* Remove stark grayscale hover */
     transition: none;
     filter: none !important;
     border: none !important;
-}
-
-.location-map:hover iframe {
-    filter: none !important;
 }
 
 .review-card {
@@ -797,6 +831,30 @@ img {
 .form-group {
     margin-bottom: 20px;
     width: 100%;
+    position: relative;
+}
+
+.form-group.has-error input,
+.form-group.has-error select,
+.form-group.has-error textarea {
+    border-color: #e8126a;
+    box-shadow: 0 0 0 3px rgba(232, 18, 106, 0.15);
+}
+
+.form-group.has-error>label {
+    color: #e8126a;
+}
+
+.date-error-msg {
+    display: none;
+    font-size: 11px;
+    color: #e8126a;
+    margin-top: 5px;
+    font-family: var(--font-body);
+}
+
+.form-group.has-error .date-error-msg {
+    display: block;
 }
 
 .form-group.half {

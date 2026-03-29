@@ -257,7 +257,7 @@
                                 <input type="text" id="name" name="name" required>
                             </div>
                             <div class="form-group half">
-                                <label for="phone">WHATSAPP NUMBER</label>
+                                <label for="phone">PHONE NUMBER</label>
                                 <input type="tel" id="phone" name="phone" required>
                             </div>
                         </div>
@@ -278,6 +278,7 @@
                             <div class="form-group half">
                                 <label for="date">DATE</label>
                                 <input type="date" id="date" name="date" required>
+                                <span class="date-error-msg"></span>
                             </div>
                             <div class="form-group half">
                                 <label for="time">TIME</label>
@@ -302,13 +303,13 @@
         <div class="container">
             <div class="stark-split alignment-center" style="align-items: center; gap: 60px;">
                 <div class="location-map">
-                    <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7772.386544653471!2d79.65630937770997!3d13.086934300000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52bc6e03ea232f%3A0x4528ef1802cd338b!2spresents%20family%20hair%20salon!5e0!3m2!1sen!2sin!4v1774680634274!5m2!1sen!2sin"
-                        width="100%" height="450"
-                        style="border:1px solid #000; filter: grayscale(100%); transition: all 0.3s ease;"
-                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-                        onmouseover="this.style.filter='grayscale(0%)'"
-                        onmouseout="this.style.filter='grayscale(100%)'"></iframe>
+                    <div class="map-frame">
+                        <div class="map-badge">📍 PRESENTS Salon, Arakkonam</div>
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7772.386544653471!2d79.65630937770997!3d13.086934300000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52bc6e03ea232f%3A0x4528ef1802cd338b!2spresents%20family%20hair%20salon!5e0!3m2!1sen!2sin!4v1774680634274!5m2!1sen!2sin"
+                            width="100%" height="420" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
                 </div>
                 <div class="reviews-content">
                     <h2>GOOGLE REVIEWS</h2>
@@ -331,9 +332,29 @@
                     </div>
 
                     <div class="review-card"
-                        style="border-left: 3px solid var(--bg-black); padding-left: 20px; margin-bottom: 40px;">
+                        style="border-left: 3px solid var(--bg-black); padding-left: 20px; margin-bottom: 25px;">
                         <p style="font-style: italic; color: var(--text-grey);">"Best bridal makeup studio in Stuartpet,
                             Arakkonam. Very premium and hygienic environment."</p>
+                        <span
+                            style="font-family: var(--font-heading); font-weight: bold; font-size: 0.9rem; display: block; margin-top: 10px;">—
+                            GOOGLE REVIEWER</span>
+                    </div>
+
+                    <div class="review-card"
+                        style="border-left: 3px solid var(--bg-black); padding-left: 20px; margin-bottom: 25px;">
+                        <p style="font-style: italic; color: var(--text-grey);">"Genuinely the best saloon in Arakkonam.
+                            High quality service at very reasonable prices. The hygiene they maintain is exceptional,
+                            and the ambience — AC, aesthetics — everything is top notch!"</p>
+                        <span
+                            style="font-family: var(--font-heading); font-weight: bold; font-size: 0.9rem; display: block; margin-top: 10px;">—
+                            GOOGLE REVIEWER</span>
+                    </div>
+
+                    <div class="review-card"
+                        style="border-left: 3px solid var(--bg-black); padding-left: 20px; margin-bottom: 40px;">
+                        <p style="font-style: italic; color: var(--text-grey);">"Had a great experience at Presents
+                            Unisex Salon! Hair stylist Raghul is very friendly and professional — he suggested a
+                            hairstyle that suited me perfectly and also recommended the best grooming products."</p>
                         <span
                             style="font-family: var(--font-heading); font-weight: bold; font-size: 0.9rem; display: block; margin-top: 10px;">—
                             GOOGLE REVIEWER</span>

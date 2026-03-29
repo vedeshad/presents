@@ -4,7 +4,31 @@
 
 // Document Ready
 $(document).ready(function() {
-    
+
+    // Set booking date input min to today (keeps it current every time page loads)
+    const _today = new Date();
+    const _pad   = n => String(n).padStart(2, '0');
+    const _todayStr = `${_today.getFullYear()}-${_pad(_today.getMonth() + 1)}-${_pad(_today.getDate())}`;
+    $('#date').attr('min', _todayStr);
+
+    // Inline date validation on change — same pattern as chatbot
+    $('#date').on('change', function () {
+        const val    = $(this).val();
+        const $group = $(this).closest('.form-group');
+        if (val) {
+            const picked = new Date(val + 'T00:00:00');
+            const today  = new Date(); today.setHours(0, 0, 0, 0);
+            if (picked < today) {
+                $(this).val('');
+                $group.addClass('has-error');
+                $group.find('.date-error-msg').text('Please select today or a future date.');
+            } else {
+                $group.removeClass('has-error');
+                $group.find('.date-error-msg').text('');
+            }
+        }
+    });
+
     // 1. Mobile Menu Toggle
     $('.mobile-menu-toggle').click(function() {
         $(this).toggleClass('active');
@@ -198,6 +222,18 @@ $(document).ready(function() {
         if(name === "") { $('#name').parent().addClass('has-error'); isValid = false; }
         if(phone === "") { $('#phone').parent().addClass('has-error'); isValid = false; }
         if(!service) { $('#service').parent().addClass('has-error'); isValid = false; }
+
+        // Date validation — reject empty or past dates
+        if (!date) {
+            $('#date').parent().addClass('has-error'); isValid = false;
+        } else {
+            const picked = new Date(date + 'T00:00:00');
+            const today  = new Date(); today.setHours(0, 0, 0, 0);
+            if (picked < today) {
+                $('#date').parent().addClass('has-error'); isValid = false;
+                $('#date').parent().find('label').attr('data-error', 'Please select today or a future date');
+            }
+        }
         
         if (isValid) {
             // Send booking payload directly to the salon's correct WhatsApp number

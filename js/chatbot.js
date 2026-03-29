@@ -256,14 +256,25 @@
         area.style.display = 'flex';
     }
 
-    // Update visible label when user picks a date
+    // Update visible label when user picks a date; reject past dates
     document.getElementById('chatbotDateInput').addEventListener('change', function () {
         const label = document.getElementById('chatbotDateLabel');
         if (this.value) {
-            const d = new Date(this.value + 'T00:00:00');
-            label.textContent = d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+            const picked = new Date(this.value + 'T00:00:00');
+            const today  = new Date(); today.setHours(0, 0, 0, 0);
+            if (picked < today) {
+                // Past date — reject and show inline error
+                this.value = '';
+                label.textContent = '⚠️ Please pick today or a future date';
+                label.classList.remove('has-value');
+                label.style.color = '#e8126a';
+                return;
+            }
+            label.style.color = '';
+            label.textContent = picked.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
             label.classList.add('has-value');
         } else {
+            label.style.color = '';
             label.textContent = 'Tap to select date';
             label.classList.remove('has-value');
         }
